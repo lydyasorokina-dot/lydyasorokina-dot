@@ -51,9 +51,10 @@ I used to run a B2B services company with heavy paperwork and strict rules - sta
 
 ---
 
-### Public n8n workflows
+### Public repositories
 
-- [**n8n-smb-workflows**](https://github.com/lydyasorokina-dot/n8n-smb-workflows) - 8 sanitized n8n workflow templates for small businesses (price lists, stock reorder approval, orders-to-accounting checks, supplier invoice checks, field service leads/routes/invoicing, and email orders), each with a full visual diagram and human-in-the-loop approval steps.
+- [**n8n-smb-workflows**](https://github.com/lydyasorokina-dot/n8n-smb-workflows) - 11 sanitized n8n workflow templates for small businesses (price lists, stock reorder approval, accounting checks, CRM lead deduplication, weekly owner digest, PDF reports, field service, and email orders), each with a visual diagram and human-in-the-loop steps.
+- [**claude-skills-for-business**](https://github.com/lydyasorokina-dot/claude-skills-for-business) - 4 Claude Code skills and agents for small teams (`beta-reader`, `board-review`, `adversarial-critic`, and `safe-acquire`) - single readable Markdown files, no scripts or API keys.
 
 ---
 
