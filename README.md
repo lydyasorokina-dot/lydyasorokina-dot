@@ -3,7 +3,7 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
-      <img alt="Lidia Sorokina - AI Adoption Advisor at Elivance" src="./assets/hero-light.svg" width="700">
+      <img alt="Lidia Sorokina - AI Adoption Advisor at Elivance" src="./assets/hero-light.svg" width="100%">
     </picture>
   </a>
 </p>
@@ -29,23 +29,23 @@ I used to run a B2B services company with heavy paperwork and strict rules - sta
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/card-01-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/card-01-light.svg">
-    <img alt="AI Implementation Plan" src="./assets/card-01-light.svg" width="340">
+    <img alt="AI Implementation Plan" src="./assets/card-01-light.svg" width="49%">
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/card-02-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/card-02-light.svg">
-    <img alt="AI for Daily Work" src="./assets/card-02-light.svg" width="340">
+    <img alt="AI for Daily Work" src="./assets/card-02-light.svg" width="49%">
   </picture>
   <br>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/card-03-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/card-03-light.svg">
-    <img alt="Connect Existing Tools" src="./assets/card-03-light.svg" width="340">
+    <img alt="Connect Existing Tools" src="./assets/card-03-light.svg" width="49%">
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/card-04-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/card-04-light.svg">
-    <img alt="Fixed Scope, Human Check" src="./assets/card-04-light.svg" width="340">
+    <img alt="Fixed Scope, Human Check" src="./assets/card-04-light.svg" width="49%">
   </picture>
 </p>
 
