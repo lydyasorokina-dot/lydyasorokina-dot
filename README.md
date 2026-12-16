@@ -59,7 +59,7 @@ I used to run a B2B services company with heavy paperwork and strict rules - sta
 
 ### In production at Elivance
 
-Elivance runs on the same kind of practical workflows I build for clients:
+Elivance runs on the same kind of practical workflows I offer to clients:
 
 - **Enquiry chain** - website form to customer record, instant acknowledgement, and a follow-up task for a person.
 - **Elli** - the AI assistant on the Elivance website chat and phone line (openly introduces itself as an AI, not a person).
